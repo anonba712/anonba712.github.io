@@ -8,16 +8,23 @@
   <meta property="og:title" content="Your Name">
   <meta property="og:description" content="One sentence about who you are.">
 
-  <!-- Font: DM Sans from Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap">
+ family=DM+Sans:wght@400;700&display=swap">
 
   <style>
+    @font-face {
+      font-family: 'BodyFont';
+      src: url('GT-America-Standard-Regular.ttf');
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'HeadlineFont';
+      src: url('GT-America-Standard-Bold.woff2');
+      font-display: swap;
+    }
     html { background: #f8f8f8; }
     body {
       margin: 0;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'BodyFont', sans-serif;
       font-size: 16px;
       line-height: 1.5;
       color: #000;
@@ -27,9 +34,10 @@
       margin: 0 auto;
       padding: calc(10vh + 46px) 24px 64px 40px;
     }
-    h1 {
+    h1, h2, h3 {
+      Font-family: 'HeadlineFont', sans-serif;
       font-size: 32px;
-      font-weight: 700;
+      font-weight: normal;
       line-height: 1.2;
       margin: 0 0 27px;
     }
@@ -59,7 +67,7 @@
   <main>
     <h1>Your Name</h1>
     <ul>
-      <li>Your role at <a href="https://www.example.com/">Your Company</a>, a short description of what it does. Some things I've worked on:
+      <li>Your role with <a href="https://www.example.com/">Your Company</a>, a short description of what it does. Some things I've worked on:
         <ul>
           <li><a href="https://www.example.com/">Project One</a></li>
           <li><a href="https://www.example.com/">Project Two</a></li>
