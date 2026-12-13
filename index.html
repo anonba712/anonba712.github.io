@@ -34,32 +34,15 @@
       padding: calc(10vh + 46px) 24px 64px 40px;
     }
     h1, h2, h3 {
-      Font-family: 'HeadlineFont', sans-serif;
+      font-family: 'HeadlineFont', sans-serif;
       font-size: 32px;
       font-weight: normal;
       line-height: 1.2;
       margin: 0 0 27px;
     }
-    ul { margin: 0; padding-left: 20px; }
-    li { margin-bottom: 8px; }
-
-    /* The two-column list inside the first bullet */
-    li ul {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      column-gap: 40px;
-      row-gap: 3.3px;
-      margin-top: 11.2px;
-      padding-bottom: 1px;
-    }
-    li li { margin-bottom: 0; }
+    p { margin: 0 0 16px; }
 
     a { color: #6e6e73; }
-
-    /* Phones: the two-column list becomes one column */
-    @media (max-width: 640px) {
-      li ul { grid-template-columns: 1fr; }
-    }
 
     .photos {
       display: grid;
@@ -87,21 +70,11 @@
 <body>
   <main>
     <h1>Trumont Trading</h1>
-    <ul>
-      <li>Backed by 10+ years of manufacturer relationships, we manage sourcing, negotiation, production, quality control, and customs, turning your design into premium custom packaging delivered to your door.
-        <ul>
-          <li><a href="https://www.example.com/">Project One</a></li>
-          <li><a href="https://www.example.com/">Project Two</a></li>
-          <li><a href="https://www.example.com/">Project Three</a></li>
-          <li><a href="https://www.example.com/">Project Four</a></li>
-          <li><a href="https://www.example.com/">Project Five</a></li>
-          <li><a href="https://www.example.com/">Project Six</a></li>
-        </ul>
-      </li>
-      <li>A fun fact about you</li>
-      <li><a href="https://x.com/yourhandle">x.com/yourhandle</a></li>
-      <li><a href="mailto:frederick@trumonttrading.com">frederick@trumonttrading.com</a></li>
-    </ul>
+
+    <p>Backed by 10+ years of manufacturer relationships, we manage sourcing, negotiation, production, quality control, and customs, turning your design into premium custom packaging delivered to your door.</p>
+    <p>A fun fact about you</p>
+    <p><a href="https://x.com/yourhandle">x.com/yourhandle</a></p>
+    <p><a href="mailto:frederick@trumonttrading.com">frederick@trumonttrading.com</a></p>
 
     <div class="photos">
       <figure>
@@ -120,11 +93,11 @@
         <img src="trumont4.jpg" alt="Describe photo 4">
         <figcaption>Spot UV treatment</figcaption>
       </figure>
-       <figure>
+      <figure>
         <img src="trumont5.jpg" alt="Describe photo 5">
         <figcaption>Metal tube printing</figcaption>
       </figure>
-       <figure>
+      <figure>
         <img src="trumont6.jpg" alt="Describe photo 6">
         <figcaption>Coffee bag printing</figcaption>
       </figure>
