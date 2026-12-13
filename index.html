@@ -61,10 +61,10 @@
       li ul { grid-template-columns: 1fr; }
     }
 
-        .photos {
+    .photos {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 24px 16px;
       margin-top: 32px;
     }
     .photos img {
@@ -73,12 +73,22 @@
       aspect-ratio: 1 / 1;
       object-fit: cover;
     }
+    .photos figure {
+      margin: 0;
+    }
+    .photos figcaption {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 1.4;
+      color: #6e6e73;
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>Trumont Trading</h1>
-    Backed by 10+ years of manufacturer relationships, we manage sourcing, negotiation, production, quality control, and customs, turning your design into premium custom packaging delivered to your door.
+    <ul>
+      <li>Backed by 10+ years of manufacturer relationships, we manage sourcing, negotiation, production, quality control, and customs, turning your design into premium custom packaging delivered to your door.
         <ul>
           <li><a href="https://www.example.com/">Project One</a></li>
           <li><a href="https://www.example.com/">Project Two</a></li>
@@ -92,12 +102,24 @@
       <li><a href="https://x.com/yourhandle">x.com/yourhandle</a></li>
       <li><a href="mailto:frederick@trumonttrading.com">frederick@trumonttrading.com</a></li>
     </ul>
-   
-        <div class="photos">
-      <img src="trumont1.jpg" alt="Describe photo 1">
-      <img src="trumont2.jpg" alt="Describe photo 2">
-      <img src="trumont3.jpg" alt="Describe photo 3">
-      <img src="trumont4.jpg" alt="Describe photo 4">
+
+    <div class="photos">
+      <figure>
+        <img src="trumont1.jpg" alt="Describe photo 1">
+        <figcaption>Caption for photo 1</figcaption>
+      </figure>
+      <figure>
+        <img src="trumont2.jpg" alt="Describe photo 2">
+        <figcaption>Caption for photo 2</figcaption>
+      </figure>
+      <figure>
+        <img src="trumont3.jpg" alt="Describe photo 3">
+        <figcaption>Caption for photo 3</figcaption>
+      </figure>
+      <figure>
+        <img src="trumont4.jpg" alt="Describe photo 4">
+        <figcaption>Caption for photo 4</figcaption>
+      </figure>
     </div>
   </main>
 </body>
