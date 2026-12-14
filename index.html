@@ -44,11 +44,11 @@
 
     a { color: #6e6e73; }
 
-      .photos {
+    .photos {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 24px 16px;
-      margin: 32px 0 32px;
+      margin: 32px 0 24px;
     }
     .photos img {
       display: block;
@@ -65,7 +65,14 @@
       line-height: 1.4;
       color: #6e6e73;
     }
-        .copyright {
+    .ai-note {
+      margin: 0 0 32px;
+      font-size: 14px;
+      line-height: 1.4;
+      font-style: italic;
+      color: #6e6e73;
+    }
+    .copyright {
       font-size: 14px;
       color: #6e6e73;
     }
@@ -103,10 +110,11 @@
         <img src="trumont6.jpg" alt="Describe photo 6">
         <figcaption>Specialty printing</figcaption>
       </figure>
-      <p>Images are AI-generated illustrations of popular finishes. Physical samples may be available on request.</p>
     </div>
-    
-      <p class="copyright">©2026 Trumont Trading LLC. All rights reserved.</p>
+
+    <p class="ai-note">Images are AI-generated illustrations of popular finishes. Physical samples may be available on request.</p>
+
+    <p class="copyright">©2026 Trumont Trading LLC. All rights reserved.</p>
   </main>
 </body>
 </html>
